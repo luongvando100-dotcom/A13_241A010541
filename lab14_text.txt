@@ -1,0 +1,1317 @@
+﻿INT4211 â€“ Láº¬P TRÃŒNH TRÃŠN CÃC THIáº¾T Bá»Š DI Äá»˜NG  Â·  HÆ¯á»šNG DáºªN THá»°C HÃ€NH
+LAB A14
+Gá»¡ lá»—i, kiá»ƒm thá»­ & Ä‘Ã³ng gÃ³i á»©ng dá»¥ng
+Tuáº§n 14 Â· 150 phÃºt online + tá»± lÃ m á»Ÿ nhÃ  Â· CÃ¡ nhÃ¢n Â· Java + Gradle Â· Äá» cÆ°Æ¡ng: má»¥c 6.1â€“6.3 Â· CLO3, CLO4
+0. Tá»•ng quan
+MÆ°á»i ba buá»•i trÆ°á»›c dáº¡y 
+cÃ¡ch viáº¿t
+ mÃ£. Buá»•i nÃ y dáº¡y cÃ¡ch 
+biáº¿t mÃ£ cá»§a mÃ¬nh cÃ³ Ä‘Ãºng khÃ´ng
+, vÃ  cÃ¡ch Ä‘Æ°a nÃ³ ra khá»i mÃ¡y cá»§a mÃ¬nh.
+CÃ¢u há»i má»Ÿ Ä‘áº§u: *app cháº¡y Ä‘Æ°á»£c trÃªn mÃ¡y báº¡n â€” Ä‘Ã³ cÃ³ pháº£i lÃ  báº±ng chá»©ng nÃ³ cháº¡y Ä‘Æ°á»£c khÃ´ng?* CÃ¢u tráº£ lá»i lÃ  khÃ´ng, vÃ  ba pháº§n cá»§a bÃ i nÃ y nÃ³i Ä‘Ãºng ba lÃ½ do.
+Má»¥c tiÃªu â€” sau bÃ i lab, báº¡n cÃ³ thá»ƒ:
+DÃ¹ng 
+Log.d / w / e
+ vá»›i TAG riÃªng vÃ  lá»c Logcat, thay cho thÃ³i quen ráº£i 
+Toast
+ kháº¯p nÆ¡i.
+Äáº·t breakpoint (ká»ƒ cáº£ breakpoint 
+cÃ³ Ä‘iá»u kiá»‡n
+), Ä‘i tá»«ng dÃ²ng báº±ng F8/F7, Ä‘á»c cá»­a sá»• 
+Variables
+ vÃ  dÃ¹ng 
+Evaluate Expression
+.
+Giáº£i thÃ­ch vÃ¬ sao mÃ£ náº±m trong 
+Activity
+ 
+khÃ´ng kiá»ƒm thá»­ Ä‘Æ°á»£c
+, vÃ  tÃ¡ch logic ra lá»›p Java thuáº§n.
+Viáº¿t unit test JUnit cháº¡y trÃªn mÃ¡y tÃ­nh: ca thÆ°á»ng, 
+ca biÃªn
+, ca rá»—ng/null, ca 
+pháº£i nÃ©m ngoáº¡i lá»‡
+.
+Táº¡o kho khÃ³a báº±ng 
+keytool
+, cáº¥u hÃ¬nh 
+signingConfig
+, vÃ  giá»¯ máº­t kháº©u ngoÃ i Git.
+Build APK release Ä‘Ã£ kÃ½, hiá»ƒu 
+versionCode
+ / 
+versionName
+, 
+minifyEnabled
+ vÃ  vai trÃ² cá»§a 
+proguard-rules.pro
+.
+Ká»ƒ ra nÄƒm thá»© 
+chá»‰ cÃ³ á»Ÿ báº£n release
+ khiáº¿n nÃ³ há»ng trong khi báº£n debug thÃ¬ khÃ´ng.
+Sáº£n pháº©m pháº£i ná»™p
+#
+Sáº£n pháº©m
+Ghi chÃº
+1
+Repo GitHub 
+A14_<MSSV>
+Lá»›p logic thuáº§n + thÆ° má»¥c 
+src/test/java
+ cÃ³ Ã­t nháº¥t 12 hÃ m 
+@Test
+2
+APK release Ä‘Ã£ kÃ½
+Giáº£ng viÃªn sáº½ táº£i vá» vÃ  cÃ i lÃªn mÃ¡y. KhÃ´ng má»Ÿ Ä‘Æ°á»£c = 0 Ä‘iá»ƒm má»¥c Ä‘Ã³
+3
+BÃ¡o cÃ¡o ngáº¯n (Word/PDF)
+Báº£ng 10 ca kiá»ƒm thá»­ thá»§ cÃ´ng + áº£nh chá»¥p má»™t phiÃªn gá»¡ lá»—i (breakpoint + cá»­a sá»• Variables)
+Chuáº©n bá»‹ trÆ°á»›c khi lÃ m
+Má»Ÿ project 
+A13
+ cá»§a báº¡n â€” bÃ i nÃ y viáº¿t test vÃ  Ä‘Ã³ng gÃ³i cho chÃ­nh nÃ³.
+Cháº¡y 
+./gradlew assembleRelease
+ má»™t láº§n 
+trÆ°á»›c
+ buá»•i há»c Ä‘á»ƒ Gradle táº£i sáºµn cÃ¡c thÆ° viá»‡n cáº§n thiáº¿t.
+MÃ¡y tháº­t: báº­t 
+CÃ i Ä‘áº·t tá»« nguá»“n khÃ´ng xÃ¡c Ä‘á»‹nh
+ Ä‘á»ƒ cÃ i Ä‘Æ°á»£c APK thá»§ cÃ´ng.
+Pháº§n 1. Logcat â€” nhÃ¬n vÃ o bÃªn trong app Ä‘ang cháº¡y (â‰ˆ 15 phÃºt)
+HÃ m
+Má»©c
+DÃ¹ng khi nÃ o
+Äá»ƒ trong báº£n release?
+Log.v
+Verbose
+Chi tiáº¿t vá»¥n váº·t lÃºc Ä‘ang dÃ² tÃ¬m
+KhÃ´ng
+Log.d
+Debug
+GiÃ¡ trá»‹ biáº¿n, luá»“ng cháº¡y â€” dÃ¹ng nhiá»u nháº¥t
+KhÃ´ng
+Log.i
+Info
+Má»‘c quan trá»ng: Ä‘Ã£ Ä‘Äƒng nháº­p, Ä‘Ã£ Ä‘á»“ng bá»™ xong
+CÃ³ thá»ƒ
+Log.w
+Warn
+Báº¥t thÆ°á»ng nhÆ°ng app váº«n cháº¡y tiáº¿p Ä‘Æ°á»£c
+CÃ³
+Log.e
+Error
+Há»ng tháº­t, 
+kÃ¨m Ä‘á»‘i tÆ°á»£ng 
+Throwable
+CÃ³
+1.1. TAG vÃ  cÃ¡ch lá»c
+// TAG Ä‘áº·t má»™t láº§n á»Ÿ Ä‘áº§u lá»›p, chá»©a MSSV Ä‘á»ƒ lá»c riÃªng cá»§a mÃ¬nh
+private static final String TAG = "A14_2201234567";
+ 
+Log.d(TAG, "tinh() chuá»—i nháº­p = \"" + nhap + "\"");
+ 
+// Tham sá»‘ thá»© ba lÃ  Throwable â€” Logcat sáº½ in cáº£ stack trace,
+// chá»‰ Ä‘Ãºng dÃ²ng nÃ o nÃ©m lá»—i. Ráº¥t nhiá»u báº¡n chá»‰ in e.getMessage()
+// vÃ  máº¥t sáº¡ch thÃ´ng tin vá»‹ trÃ­.
+Log.w(TAG, "Bá» qua pháº§n tá»­ khÃ´ng pháº£i sá»‘: " + phan, e);
+Trong Ã´ 
+Filter
+ cá»§a Logcat, gÃµ 
+tag:A14
+ Ä‘á»ƒ chá»‰ tháº¥y log cá»§a mÃ¬nh. CÃº phÃ¡p khÃ¡c: 
+package:mine
+, 
+level:warn
+, vÃ  cÃ³ thá»ƒ káº¿t há»£p: 
+tag:A14 level:warn
+.
+Äá»«ng dÃ¹ng System.out.println
+NÃ³ 
+khÃ´ng cÃ³ TAG
+ nÃªn khÃ´ng lá»c Ä‘Æ°á»£c.
+NÃ³ 
+khÃ´ng cÃ³ má»©c
+ nÃªn khÃ´ng phÃ¢n loáº¡i Ä‘Æ°á»£c.
+TrÃªn má»™t sá»‘ thiáº¿t bá»‹ nÃ³ bá»‹ bá» qua hoÃ n toÃ n â€” báº¡n ngá»“i chá» dÃ²ng log khÃ´ng bao giá» xuáº¥t hiá»‡n.
+1.2. Debugger â€” breakpoint thay cho ráº£i Toast
+CÃ´ng cá»¥
+PhÃ­m táº¯t
+LÃ m gÃ¬
+Äáº·t breakpoint
+Báº¥m vÃ o lá» trÃ¡i sá»‘ dÃ²ng
+Dá»«ng chÆ°Æ¡ng trÃ¬nh 
+ngay trÆ°á»›c khi
+ cháº¡y dÃ²ng Ä‘Ã³
+Step Over
+F8
+Cháº¡y háº¿t dÃ²ng hiá»‡n táº¡i, khÃ´ng chui vÃ o hÃ m
+Step Into
+F7
+Chui vÃ o trong hÃ m Ä‘ang Ä‘Æ°á»£c gá»i
+Step Out
+Shift+F8
+Cháº¡y ná»‘t hÃ m hiá»‡n táº¡i rá»“i dá»«ng á»Ÿ nÆ¡i gá»i nÃ³
+Resume
+F9
+Cháº¡y tiáº¿p tá»›i breakpoint káº¿ tiáº¿p
+Variables
+cá»­a sá»• dÆ°á»›i
+Xem giÃ¡ trá»‹ 
+má»i
+ biáº¿n táº¡i thá»i Ä‘iá»ƒm dá»«ng
+Evaluate Expression
+Alt+F8
+GÃµ biá»ƒu thá»©c báº¥t ká»³ vÃ  xem káº¿t quáº£ ngay
+Breakpoint cÃ³ Ä‘iá»u kiá»‡n
+Chuá»™t pháº£i vÃ o cháº¥m Ä‘á», gÃµ má»™t biá»ƒu thá»©c boolean vÃ o Ã´ 
+Condition
+. ChÆ°Æ¡ng trÃ¬nh chá»‰ dá»«ng khi biá»ƒu thá»©c Ä‘Ã³ Ä‘Ãºng.
+i == 47
+ â€” dá»«ng Ä‘Ãºng vÃ²ng láº·p thá»© 48 trong má»™t vÃ²ng 500 vÃ²ng.
+sv.getDiem() > 10
+ â€” dá»«ng Ä‘Ãºng lÃºc gáº·p báº£n ghi cÃ³ dá»¯ liá»‡u há»ng.
+maSv.equals("2201234567")
+ â€” dá»«ng Ä‘Ãºng sinh viÃªn báº¡n Ä‘ang tÃ¬m.
+Breakpoint khÃ´ng dá»«ng?
+Báº¡n Ä‘Ã£ báº¥m 
+Run
+ (tam giÃ¡c xanh) thay vÃ¬ 
+Debug
+ (con bá» bÃªn cáº¡nh).
+ÄÃ¢y lÃ  cÃ¢u há»i sá»‘ má»™t cá»§a buá»•i há»c, má»—i khÃ³a Ä‘á»u cÃ³.
+VÃ¬ sao debugger hÆ¡n háº³n Toast: nÃ³ cho báº¡n tháº¥y 
+toÃ n bá»™ tráº¡ng thÃ¡i
+ táº¡i thá»i Ä‘iá»ƒm dá»«ng, cÃ²n Toast chá»‰ cho tháº¥y Ä‘Ãºng thá»© báº¡n nghÄ© ra Ä‘á»ƒ in. Lá»—i thÆ°á»ng náº±m á»Ÿ biáº¿n mÃ  báº¡n khÃ´ng nghÄ© tá»›i.
+Pháº§n 2. Kiá»ƒm thá»­ (â‰ˆ 50 phÃºt)
+2.1. VÃ¬ sao mÃ£ cá»§a báº¡n hiá»‡n chÆ°a kiá»ƒm thá»­ Ä‘Æ°á»£c
+Má»Ÿ 
+MainActivity
+ cá»§a app A13 vÃ  tÃ¬m xem cÃ´ng thá»©c tÃ­nh Ä‘iá»ƒm trung bÃ¬nh náº±m á»Ÿ Ä‘Ã¢u. Pháº§n lá»›n cÃ¡c báº¡n sáº½ tháº¥y nÃ³ náº±m trong hÃ m xá»­ lÃ½ nÃºt báº¥m. 
+ÄÃ³ chÃ­nh lÃ  váº¥n Ä‘á».
+Äá»ƒ cháº¡y Ä‘Æ°á»£c 
+MainActivity
+, cáº§n cáº£ bá»™ khung Android: 
+Context
+, vÃ²ng Ä‘á»i, má»™t thiáº¿t bá»‹.
+Trong thÆ° má»¥c 
+src/test/java
+ thÃ¬ 
+khÃ´ng cÃ³ thá»© nÃ o
+ trong sá»‘ Ä‘Ã³.
+Káº¿t quáº£: báº¡n nháº­n 
+NullPointerException
+, hoáº·c thÃ´ng bÃ¡o 
+Method ... not mocked
+.
+NguyÃªn táº¯c dÃ¹ng Ä‘Æ°á»£c suá»‘t Ä‘á»i nghá»
+Activity chá»‰ lÃ m ba viá»‡c: 
+láº¥y dá»¯ liá»‡u tá»« Ã´ nháº­p
+, 
+gá»i má»™t hÃ m
+, 
+hiá»ƒn thá»‹ káº¿t quáº£
+.
+Má»i tÃ­nh toÃ¡n náº±m á»Ÿ lá»›p khÃ¡c â€” lá»›p Java thuáº§n, khÃ´ng 
+import
+ gÃ¬ cá»§a Android.
+TÃ¡ch DAO ra khá»i Activity á»Ÿ A12/A13 cÅ©ng chÃ­nh lÃ  Ã¡p dá»¥ng nguyÃªn táº¯c nÃ y cho pháº§n cÆ¡ sá»Ÿ dá»¯ liá»‡u.
+2.2. DiemUtil â€” lá»›p logic thuáº§n
+Äáº·t táº¡i 
+app/src/main/java/vn/edu/vhu/ltdd/a14test/DiemUtil.java
+.
+package vn.edu.vhu.ltdd.a14test;
+ 
+import java.util.List;
+ 
+/**
+ * Lá»›p LOGIC THUáº¦N: khÃ´ng nháº¯c tá»›i Context, View, Activity hay báº¥t cá»© thá»© gÃ¬
+ * cá»§a Android. Nhá» váº­y nÃ³ cháº¡y Ä‘Æ°á»£c trong unit test trÃªn mÃ¡y tÃ­nh (thÆ° má»¥c
+ * src/test/java) â€” nhanh, khÃ´ng cáº§n mÃ¡y áº£o.
+ *
+ * Quy táº¯c rÃºt ra: muá»‘n kiá»ƒm thá»­ Ä‘Æ°á»£c thÃ¬ pháº£i tÃ¡ch logic ra khá»i mÃ n hÃ¬nh.
+ */
+public final class DiemUtil {
+ 
+    private DiemUtil() { }   // lá»›p tiá»‡n Ã­ch, khÃ´ng cho táº¡o Ä‘á»‘i tÆ°á»£ng
+ 
+    /**
+     * Äiá»ƒm trung bÃ¬nh cÃ³ trá»ng sá»‘.
+     *
+     * @param diem    máº£ng Ä‘iá»ƒm thÃ nh pháº§n
+     * @param trongSo máº£ng trá»ng sá»‘, cÃ¹ng Ä‘á»™ dÃ i vá»›i diem
+     * @return trung bÃ¬nh lÃ m trÃ²n 2 chá»¯ sá»‘
+     * @throws IllegalArgumentException náº¿u hai máº£ng khÃ¡c Ä‘á»™ dÃ i, rá»—ng,
+     *                                  hoáº·c tá»•ng trá»ng sá»‘ báº±ng 0
+     */
+    public static double trungBinhCoTrongSo(double[] diem, double[] trongSo) {
+        if (diem == null || trongSo == null) {
+            throw new IllegalArgumentException("Máº£ng Ä‘iá»ƒm hoáº·c trá»ng sá»‘ null");
+        }
+        if (diem.length == 0 || diem.length != trongSo.length) {
+            throw new IllegalArgumentException("Hai máº£ng pháº£i khÃ¡c rá»—ng vÃ  cÃ¹ng Ä‘á»™ dÃ i");
+        }
+        double tuSo = 0, mauSo = 0;
+        for (int i = 0; i < diem.length; i++) {
+            tuSo += diem[i] * trongSo[i];
+            mauSo += trongSo[i];
+        }
+        if (mauSo == 0) {
+            throw new IllegalArgumentException("Tá»•ng trá»ng sá»‘ báº±ng 0");
+        }
+        // Math.round tráº£ vá» long; chia 100.0 (cÃ³ .0) Ä‘á»ƒ KHÃ”NG bá»‹ chia nguyÃªn.
+        return Math.round(tuSo / mauSo * 100) / 100.0;
+    }
+ 
+    /**
+     * Xáº¿p loáº¡i theo quy cháº¿: Xuáº¥t sáº¯c â‰¥ 9, Giá»i â‰¥ 8, KhÃ¡ â‰¥ 7,
+     * Trung bÃ¬nh â‰¥ 5, cÃ²n láº¡i Yáº¿u.
+     *
+     * ChÃº Ã½ thá»© tá»± so sÃ¡nh: pháº£i Ä‘i tá»« má»‘c CAO xuá»‘ng THáº¤P.
+     * Náº¿u viáº¿t ngÆ°á»£c láº¡i, má»i Ä‘iá»ƒm â‰¥ 5 Ä‘á»u rÆ¡i vÃ o "Trung bÃ¬nh".
+     */
+    public static String xepLoai(double diem) {
+        if (diem < 0 || diem > 10) {
+            throw new IllegalArgumentException("Äiá»ƒm ngoÃ i khoáº£ng 0â€“10: " + diem);
+        }
+        if (diem >= 9) return "Xuáº¥t sáº¯c";
+        if (diem >= 8) return "Giá»i";
+        if (diem >= 7) return "KhÃ¡";
+        if (diem >= 5) return "Trung bÃ¬nh";
+        return "Yáº¿u";
+    }
+ 
+    /**
+     * Äáº¿m sá»‘ sinh viÃªn Ä‘áº¡t (Ä‘iá»ƒm â‰¥ 5) trong danh sÃ¡ch.
+     * Bá» qua pháº§n tá»­ null thay vÃ¬ nÃ©m ngoáº¡i lá»‡.
+     */
+    public static int demDat(List<Double> dsDiem) {
+        if (dsDiem == null) return 0;
+        int dem = 0;
+        for (Double d : dsDiem) {
+            if (d != null && d >= 5) dem++;
+        }
+        return dem;
+    }
+ 
+    /**
+     * Tá»‰ lá»‡ Ä‘áº¡t tÃ­nh theo pháº§n trÄƒm, lÃ m trÃ²n tá»›i 1 chá»¯ sá»‘.
+     * Danh sÃ¡ch rá»—ng tráº£ vá» 0 chá»© khÃ´ng chia cho 0.
+     */
+    public static double tiLeDat(List<Double> dsDiem) {
+        if (dsDiem == null || dsDiem.isEmpty()) return 0;
+        // 100.0 chá»© khÃ´ng pháº£i 100: viáº¿t 100 thÃ¬ phÃ©p chia hai sá»‘ nguyÃªn
+        // sáº½ cáº¯t máº¥t pháº§n tháº­p phÃ¢n â€” Ä‘Ã¢y lÃ  lá»—i kinh Ä‘iá»ƒn.
+        double tiLe = demDat(dsDiem) * 100.0 / dsDiem.size();
+        return Math.round(tiLe * 10) / 10.0;
+    }
+}
+Hai chi tiáº¿t Ä‘Ã¡ng chÃº Ã½
+Thá»© tá»± so sÃ¡nh trong 
+xepLoai
+ pháº£i Ä‘i tá»« má»‘c cao xuá»‘ng tháº¥p.
+ Viáº¿t ngÆ°á»£c láº¡i thÃ¬ má»i Ä‘iá»ƒm tá»« 5 trá»Ÿ lÃªn Ä‘á»u rÆ¡i vÃ o "Trung bÃ¬nh". Äá»c mÃ£ ráº¥t khÃ³ tháº¥y; test thÃ¬ báº¯t Ä‘Æ°á»£c ngay.
+**
+demDat(ds) * 100.0 / ds.size()
+ chá»© khÃ´ng pháº£i 
+* 100
+.** Viáº¿t 
+100
+ lÃ  phÃ©p chia hai sá»‘ nguyÃªn vÃ  pháº§n tháº­p phÃ¢n bá»‹ cáº¯t máº¥t: 1 Ä‘áº¡t trÃªn 3 ngÆ°á»i ra 
+33
+ thay vÃ¬ 
+33.3
+. ÄÃ¢y lÃ  lá»—i kinh Ä‘iá»ƒn.
+2.3. ValidateUtil â€” kiá»ƒm tra dá»¯ liá»‡u nháº­p
+Äáº·t táº¡i 
+app/src/main/java/vn/edu/vhu/ltdd/a14test/ValidateUtil.java
+. Tráº£ vá» 
+chuá»—i thÃ´ng bÃ¡o lá»—i
+, hoáº·c 
+null
+ khi há»£p lá»‡ â€” kiá»ƒu tráº£ vá» nÃ y tiá»‡n hÆ¡n 
+boolean
+ vÃ¬ mÃ n hÃ¬nh cáº§n biáº¿t sai á»Ÿ Ä‘Ã¢u Ä‘á»ƒ gá»i 
+setError
+.
+package vn.edu.vhu.ltdd.a14test;
+ 
+/**
+ * Kiá»ƒm tra dá»¯ liá»‡u nháº­p. CÅ©ng lÃ  logic thuáº§n Ä‘á»ƒ unit test Ä‘Æ°á»£c.
+ *
+ * Tráº£ vá» chuá»—i THÃ”NG BÃO Lá»–I, hoáº·c null khi há»£p lá»‡.
+ * Kiá»ƒu tráº£ vá» nÃ y tiá»‡n hÆ¡n boolean vÃ¬ mÃ n hÃ¬nh cáº§n biáº¿t sai á»Ÿ Ä‘Ã¢u Ä‘á»ƒ setError.
+ */
+public final class ValidateUtil {
+ 
+    private ValidateUtil() { }
+ 
+    /** MSSV cá»§a trÆ°á»ng: Ä‘Ãºng 10 chá»¯ sá»‘. */
+    public static String kiemTraMaSv(String ma) {
+        if (ma == null || ma.trim().isEmpty()) return "ChÆ°a nháº­p mÃ£ sinh viÃªn";
+        String s = ma.trim();
+        if (s.length() != 10) return "MÃ£ sinh viÃªn pháº£i cÃ³ Ä‘Ãºng 10 chá»¯ sá»‘";
+        for (int i = 0; i < s.length(); i++) {
+            if (!Character.isDigit(s.charAt(i))) return "MÃ£ sinh viÃªn chá»‰ gá»“m chá»¯ sá»‘";
+        }
+        return null;
+    }
+ 
+    /** Há» tÃªn: Ã­t nháº¥t 2 tá»«, khÃ´ng chá»©a chá»¯ sá»‘. */
+    public static String kiemTraHoTen(String ten) {
+        if (ten == null || ten.trim().isEmpty()) return "ChÆ°a nháº­p há» tÃªn";
+        String s = ten.trim().replaceAll("\\s+", " ");
+        if (!s.contains(" ")) return "Há» tÃªn pháº£i cÃ³ Ã­t nháº¥t hai tá»«";
+        for (int i = 0; i < s.length(); i++) {
+            if (Character.isDigit(s.charAt(i))) return "Há» tÃªn khÃ´ng Ä‘Æ°á»£c chá»©a chá»¯ sá»‘";
+        }
+        return null;
+    }
+ 
+    /**
+     * Email: ráº¥t Ä‘Æ¡n giáº£n, chá»‰ cáº§n cÃ³ @ vÃ  cÃ³ dáº¥u cháº¥m phÃ­a sau @.
+     * KhÃ´ng cá»‘ viáº¿t biá»ƒu thá»©c chÃ­nh quy "Ä‘Ãºng chuáº©n RFC" â€” nÃ³ dÃ i hÃ ng trÄƒm
+     * kÃ½ tá»± vÃ  váº«n sai; cÃ¡ch duy nháº¥t cháº¯c cháº¯n lÃ  gá»­i thÆ° xÃ¡c nháº­n.
+     */
+    public static String kiemTraEmail(String email) {
+        if (email == null || email.trim().isEmpty()) return null;   // Ä‘á»ƒ trá»‘ng Ä‘Æ°á»£c
+        String s = email.trim();
+        int at = s.indexOf('@');
+        if (at <= 0) return "Email pháº£i cÃ³ kÃ½ tá»± @";
+        if (s.indexOf('@', at + 1) >= 0) return "Email chá»‰ Ä‘Æ°á»£c cÃ³ má»™t kÃ½ tá»± @";
+        String mien = s.substring(at + 1);
+        if (!mien.contains(".") || mien.startsWith(".") || mien.endsWith(".")) {
+            return "Pháº§n sau @ chÆ°a há»£p lá»‡";
+        }
+        return null;
+    }
+ 
+    /** Äiá»ƒm: sá»‘ thá»±c trong khoáº£ng 0â€“10, cháº¥p nháº­n cáº£ dáº¥u pháº©y tháº­p phÃ¢n. */
+    public static String kiemTraDiem(String diem) {
+        if (diem == null || diem.trim().isEmpty()) return "ChÆ°a nháº­p Ä‘iá»ƒm";
+        double d;
+        try {
+            d = Double.parseDouble(diem.trim().replace(',', '.'));
+        } catch (NumberFormatException e) {
+            return "Äiá»ƒm pháº£i lÃ  sá»‘";
+        }
+        if (d < 0 || d > 10) return "Äiá»ƒm pháº£i trong khoáº£ng 0â€“10";
+        return null;
+    }
+}
+2.4. Viáº¿t test Ä‘áº§u tiÃªn
+Äáº·t táº¡i 
+app/src/test/java/vn/edu/vhu/ltdd/a14test/DiemUtilTest.java
+ â€” 
+chÃº Ã½ thÆ° má»¥c 
+test
+, khÃ´ng pháº£i 
+main
+. Äáº·t nháº§m chá»— lÃ  test khÃ´ng cháº¡y.
+package vn.edu.vhu.ltdd.a14test;
+ 
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertThrows;
+ 
+import org.junit.Test;
+ 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+ 
+/**
+ * Äáº·t táº¡i: app/src/test/java/vn/edu/vhu/ltdd/a14test/DiemUtilTest.java
+ *
+ * ÄÃ¢y lÃ  UNIT TEST cháº¡y trÃªn mÃ¡y tÃ­nh (JVM), khÃ´ng cáº§n mÃ¡y áº£o Android.
+ * Cháº¡y báº±ng cÃ¡ch báº¥m mÅ©i tÃªn xanh bÃªn trÃ¡i tÃªn lá»›p, hoáº·c:
+ *     ./gradlew testDebugUnitTest
+ *
+ * Quy Æ°á»›c Ä‘áº·t tÃªn hÃ m test: <viá»‡c Ä‘ang thá»­>_<Ä‘áº§u vÃ o>_<káº¿t quáº£ mong Ä‘á»£i>.
+ * TÃªn dÃ i nhÆ°ng khi test Ä‘á», báº¡n Ä‘á»c tÃªn lÃ  biáº¿t ngay há»ng á»Ÿ Ä‘Ã¢u.
+ */
+public class DiemUtilTest {
+ 
+    private static final double SAI_SO = 0.001;
+ 
+    // ------------------------------------------- trungBinhCoTrongSo -------
+ 
+    @Test
+    public void trungBinh_truongHopThuong_tinhDung() {
+        double[] diem = {8.0, 6.0};
+        double[] ts = {0.3, 0.7};
+        // 8*0.3 + 6*0.7 = 2.4 + 4.2 = 6.6 ; tá»•ng trá»ng sá»‘ = 1.0
+        assertEquals(6.6, DiemUtil.trungBinhCoTrongSo(diem, ts), SAI_SO);
+    }
+ 
+    @Test
+    public void trungBinh_trongSoKhongCong1_vanChiaDung() {
+        double[] diem = {10.0, 0.0};
+        double[] ts = {3, 1};
+        // (30 + 0) / 4 = 7.5
+        assertEquals(7.5, DiemUtil.trungBinhCoTrongSo(diem, ts), SAI_SO);
+    }
+ 
+    @Test
+    public void trungBinh_mangRong_nemNgoaiLe() {
+        assertThrows(IllegalArgumentException.class,
+                () -> DiemUtil.trungBinhCoTrongSo(new double[]{}, new double[]{}));
+    }
+ 
+    @Test
+    public void trungBinh_khacDoDai_nemNgoaiLe() {
+        assertThrows(IllegalArgumentException.class,
+                () -> DiemUtil.trungBinhCoTrongSo(new double[]{5}, new double[]{1, 1}));
+    }
+ 
+    @Test
+    public void trungBinh_tongTrongSoBang0_nemNgoaiLe() {
+        assertThrows(IllegalArgumentException.class,
+                () -> DiemUtil.trungBinhCoTrongSo(new double[]{5, 5}, new double[]{0, 0}));
+    }
+ 
+    // -------------------------------------------------------- xepLoai -----
+ 
+    /**
+     * Kiá»ƒm thá»­ GIÃ TRá»Š BIÃŠN. Lá»—i hay náº±m Ä‘Ãºng á»Ÿ chá»— >= hay >,
+     * nÃªn pháº£i thá»­ cáº£ Ä‘iá»ƒm ngay táº¡i má»‘c láº«n Ä‘iá»ƒm ngay dÆ°á»›i má»‘c.
+     */
+    @Test
+    public void xepLoai_tungMoc_dungNhan() {
+        assertEquals("Xuáº¥t sáº¯c", DiemUtil.xepLoai(10));
+        assertEquals("Xuáº¥t sáº¯c", DiemUtil.xepLoai(9));
+        assertEquals("Giá»i", DiemUtil.xepLoai(8.99));
+        assertEquals("Giá»i", DiemUtil.xepLoai(8));
+        assertEquals("KhÃ¡", DiemUtil.xepLoai(7.99));
+        assertEquals("KhÃ¡", DiemUtil.xepLoai(7));
+        assertEquals("Trung bÃ¬nh", DiemUtil.xepLoai(6.99));
+        assertEquals("Trung bÃ¬nh", DiemUtil.xepLoai(5));
+        assertEquals("Yáº¿u", DiemUtil.xepLoai(4.99));
+        assertEquals("Yáº¿u", DiemUtil.xepLoai(0));
+    }
+ 
+    @Test
+    public void xepLoai_ngoaiKhoang_nemNgoaiLe() {
+        assertThrows(IllegalArgumentException.class, () -> DiemUtil.xepLoai(-0.1));
+        assertThrows(IllegalArgumentException.class, () -> DiemUtil.xepLoai(10.1));
+    }
+ 
+    // ----------------------------------------------- demDat / tiLeDat -----
+ 
+    @Test
+    public void demDat_coNullTrongDanhSach_boQuaNull() {
+        List<Double> ds = new ArrayList<>(Arrays.asList(8.0, null, 4.0, 5.0));
+        assertEquals(2, DiemUtil.demDat(ds));
+    }
+ 
+    @Test
+    public void demDat_danhSachNull_traVe0() {
+        assertEquals(0, DiemUtil.demDat(null));
+    }
+ 
+    @Test
+    public void tiLeDat_batHetChiaNguyen() {
+        // 1 Ä‘áº¡t / 3 pháº§n tá»­ = 33.333â€¦% â†’ lÃ m trÃ²n 33.3
+        // Náº¿u trong hÃ m viáº¿t "* 100" thay vÃ¬ "* 100.0" thÃ¬ káº¿t quáº£ ra 33.0 vÃ  test Ä‘á».
+        List<Double> ds = Arrays.asList(8.0, 4.0, 4.0);
+        assertEquals(33.3, DiemUtil.tiLeDat(ds), SAI_SO);
+    }
+ 
+    @Test
+    public void tiLeDat_danhSachRong_traVe0KhongChiaCho0() {
+        assertEquals(0.0, DiemUtil.tiLeDat(new ArrayList<>()), SAI_SO);
+    }
+}
+Quy Æ°á»›c Ä‘áº·t tÃªn hÃ m test
+<viá»‡c Ä‘ang thá»­>_<Ä‘áº§u vÃ o>_<káº¿t quáº£ mong Ä‘á»£i>
+. TÃªn dÃ i, nhÆ°ng khi test Ä‘á» báº¡n chá»‰ cáº§n Ä‘á»c tÃªn lÃ  biáº¿t há»ng á»Ÿ Ä‘Ã¢u, khÃ´ng pháº£i má»Ÿ mÃ£ ra dÃ².
+2.5. Chá»n ca thá»­ â€” thá»­ cÃ¡i gÃ¬ thÃ¬ má»›i Ä‘Ã¡ng cÃ´ng?
+Loáº¡i ca
+VÃ­ dá»¥ vá»›i 
+tiLeDat(danhSach)
+VÃ¬ sao quan trá»ng
+TrÆ°á»ng há»£p thÆ°á»ng
+3 ngÆ°á»i, 2 Ä‘áº¡t â†’ 66.7%
+Chá»©ng minh hÃ m lÃ m Ä‘Ãºng viá»‡c chÃ­nh
+GiÃ¡ trá»‹ biÃªn
+Äiá»ƒm Ä‘Ãºng báº±ng 5 (má»‘c Ä‘áº¡t), vÃ  4.99
+Lá»—i 
+>=
+ hay 
+>
+ náº±m 
+Ä‘Ãºng á»Ÿ Ä‘Ã¢y
+Rá»—ng / null
+Danh sÃ¡ch rá»—ng â†’ 0, khÃ´ng chia cho 0
+Nguá»“n cá»§a pháº§n lá»›n crash tháº­t
+Dá»¯ liá»‡u báº©n
+CÃ³ pháº§n tá»­ 
+null
+ xen giá»¯a
+Dá»¯ liá»‡u tháº­t luÃ´n báº©n hÆ¡n dá»¯ liá»‡u máº«u
+Pháº£i nÃ©m lá»—i
+Hai máº£ng khÃ¡c Ä‘á»™ dÃ i
+HÃ m im láº·ng nuá»‘t lá»—i cÃ²n tá»‡ hÆ¡n hÃ m nÃ©m lá»—i
+BÃ i táº­p nhá» 30 giÃ¢y â€” lÃ m ngay
+Trong 
+DiemUtil.tiLeDat
+, sá»­a 
+100.0
+ thÃ nh 
+100
+. Cháº¡y láº¡i test.
+HÃ m 
+tiLeDat_batHetChiaNguyen
+ sáº½ 
+Ä‘á»
+: mong 33.3 nhÆ°ng nháº­n 33.0.
+Sá»­a láº¡i. Báº¡n vá»«a táº­n máº¯t tháº¥y má»™t test cá»©u báº¡n khá»i má»™t lá»—i mÃ  máº¯t thÆ°á»ng khÃ´ng nhÃ¬n ra.
+2.6. ValidateUtilTest vÃ  @Before
+package vn.edu.vhu.ltdd.a14test;
+ 
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotNull;
+import static org.junit.Assert.assertNull;
+ 
+import org.junit.Before;
+import org.junit.Test;
+ 
+/**
+ * Äáº·t táº¡i: app/src/test/java/vn/edu/vhu/ltdd/a14test/ValidateUtilTest.java
+ *
+ * Má»—i hÃ m test chá»‰ kiá»ƒm tra Má»˜T Ä‘iá»u. Khi test Ä‘á», báº¡n biáº¿t ngay Ä‘iá»u nÃ o há»ng,
+ * thay vÃ¬ pháº£i dÃ² trong má»™t hÃ m test dÃ i 40 dÃ²ng.
+ */
+public class ValidateUtilTest {
+ 
+    private String maHopLe;
+ 
+    /** Cháº¡y TRÆ¯á»šC má»—i hÃ m @Test â€” nÆ¡i chuáº©n bá»‹ dá»¯ liá»‡u dÃ¹ng chung. */
+    @Before
+    public void chuanBi() {
+        maHopLe = "2201234567";
+    }
+ 
+    @Test
+    public void maSv_dungMuoiChuSo_hopLe() {
+        assertNull(ValidateUtil.kiemTraMaSv(maHopLe));
+    }
+ 
+    @Test
+    public void maSv_coKhoangTrangHaiDau_vanHopLe() {
+        assertNull(ValidateUtil.kiemTraMaSv("  " + maHopLe + "  "));
+    }
+ 
+    @Test
+    public void maSv_thieuMotChuSo_baoLoiDoDai() {
+        assertEquals("MÃ£ sinh viÃªn pháº£i cÃ³ Ä‘Ãºng 10 chá»¯ sá»‘",
+                ValidateUtil.kiemTraMaSv("220123456"));
+    }
+ 
+    @Test
+    public void maSv_coChuCai_baoLoiKyTu() {
+        assertEquals("MÃ£ sinh viÃªn chá»‰ gá»“m chá»¯ sá»‘",
+                ValidateUtil.kiemTraMaSv("22012345A7"));
+    }
+ 
+    @Test
+    public void maSv_null_baoLoiTrong() {
+        assertNotNull(ValidateUtil.kiemTraMaSv(null));
+    }
+ 
+    @Test
+    public void hoTen_haiTu_hopLe() {
+        assertNull(ValidateUtil.kiemTraHoTen("Nguyá»…n An"));
+    }
+ 
+    @Test
+    public void hoTen_motTu_baoLoi() {
+        assertNotNull(ValidateUtil.kiemTraHoTen("An"));
+    }
+ 
+    @Test
+    public void hoTen_coChuSo_baoLoi() {
+        assertNotNull(ValidateUtil.kiemTraHoTen("Nguyá»…n VÄƒn 2"));
+    }
+ 
+    @Test
+    public void email_boTrong_chapNhan() {
+        assertNull(ValidateUtil.kiemTraEmail(""));
+        assertNull(ValidateUtil.kiemTraEmail(null));
+    }
+ 
+    @Test
+    public void email_dungDinhDang_hopLe() {
+        assertNull(ValidateUtil.kiemTraEmail("an.nv@vhu.edu.vn"));
+    }
+ 
+    @Test
+    public void email_thieuCham_baoLoi() {
+        assertNotNull(ValidateUtil.kiemTraEmail("an@vhu"));
+    }
+ 
+    @Test
+    public void email_haiKyTuA_baoLoi() {
+        assertNotNull(ValidateUtil.kiemTraEmail("a@b@vhu.edu.vn"));
+    }
+ 
+    @Test
+    public void diem_dauPhayThapPhan_chapNhan() {
+        assertNull(ValidateUtil.kiemTraDiem("8,5"));
+    }
+ 
+    @Test
+    public void diem_lonHonMuoi_baoLoi() {
+        assertNotNull(ValidateUtil.kiemTraDiem("10.1"));
+    }
+ 
+    @Test
+    public void diem_khongPhaiSo_baoLoi() {
+        assertEquals("Äiá»ƒm pháº£i lÃ  sá»‘", ValidateUtil.kiemTraDiem("tÃ¡m"));
+    }
+}
+@Before
+ cháº¡y 
+trÆ°á»›c má»—i
+ hÃ m 
+@Test
+ â€” nÆ¡i chuáº©n bá»‹ dá»¯ liá»‡u dÃ¹ng chung.
+Má»—i hÃ m test chá»‰ kiá»ƒm tra 
+má»™t
+ Ä‘iá»u. Khi test Ä‘á», báº¡n biáº¿t ngay Ä‘iá»u nÃ o há»ng.
+assertThrows
+ cáº§n JUnit 4.13 trá»Ÿ lÃªn. MÃ¡y bÃ¡o khÃ´ng tÃ¬m tháº¥y thÃ¬ kiá»ƒm tra dÃ²ng 
+testImplementation("junit:junit:4.13.2")
+.
+CÃ¡ch cháº¡y test
+Báº¥m mÅ©i tÃªn xanh bÃªn trÃ¡i tÃªn lá»›p hoáº·c tÃªn hÃ m trong Android Studio.
+Hoáº·c dÃ²ng lá»‡nh: 
+./gradlew testDebugUnitTest
+. BÃ¡o cÃ¡o HTML náº±m á»Ÿ 
+app/build/reports/tests/
+.
+50 test cháº¡y trÃªn JVM máº¥t khoáº£ng 2 giÃ¢y â€” khÃ´ng cáº§n mÃ¡y áº£o.
+Ká»³ vá»ng cá»§a mÃ´n nÃ y
+KhÃ´ng yÃªu cáº§u phá»§ 100% mÃ£.
+YÃªu cáº§u: 
+má»i hÃ m tÃ­nh toÃ¡n pháº£i cÃ³ Ã­t nháº¥t má»™t ca thÆ°á»ng, má»™t ca biÃªn vÃ  má»™t ca lá»—i
+.
+Pháº§n 3. App nhá» Ä‘á»ƒ gá»¡ lá»—i (â‰ˆ 10 phÃºt)
+Má»™t mÃ n hÃ¬nh Ä‘Æ¡n giáº£n Ä‘á»ƒ cÃ³ cÃ¡i mÃ  gá»¡ lá»—i vÃ  Ä‘Ã³ng gÃ³i. ToÃ n bá»™ phÃ©p tÃ­nh náº±m trong 
+DiemUtil
+ nÃªn test cháº¡y Ä‘Æ°á»£c mÃ  khÃ´ng cáº§n mÃ¡y áº£o.
+3.1. res/values/strings.xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO: thay 2201234567 báº±ng MSSV cá»§a báº¡n -->
+    <string name="app_name">A14 TÃ­nh Ä‘iá»ƒm â€“ 2201234567</string>
+    <string name="mo_ta">Nháº­p cÃ¡c Ä‘iá»ƒm thÃ nh pháº§n, cÃ¡ch nhau báº±ng dáº¥u pháº©y hoáº·c khoáº£ng tráº¯ng.</string>
+    <string name="hint_diem">8.5 7 9.25 4</string>
+    <string name="nut_tinh">TÃ­nh</string>
+    <string name="chua_tinh">Káº¿t quáº£ sáº½ hiá»‡n á»Ÿ Ä‘Ã¢y.</string>
+    <string name="chua_nhap">Báº¡n chÆ°a nháº­p Ä‘iá»ƒm nÃ o.</string>
+    <string name="khong_co_so_hop_le">KhÃ´ng Ä‘á»c Ä‘Æ°á»£c sá»‘ nÃ o tá»« chuá»—i Ä‘Ã£ nháº­p.</string>
+    <string name="trung_binh">Trung bÃ¬nh</string>
+    <string name="xep_loai">Xáº¿p loáº¡i</string>
+    <string name="ti_le_dat">Tá»‰ lá»‡ Ä‘áº¡t</string>
+    <string name="loi_du_lieu">Lá»—i dá»¯ liá»‡u: %1$s</string>
+</resources>
+3.2. res/layout/activity_main.xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="20dp">
+ 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="@string/app_name"
+        android:textColor="#0F2A3F"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+ 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp"
+        android:text="@string/mo_ta"
+        android:textColor="#5B6770"
+        android:textSize="13sp" />
+ 
+    <EditText
+        android:id="@+id/edtDiem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_diem"
+        android:importantForAutofill="no"
+        android:inputType="text" />
+ 
+    <Button
+        android:id="@+id/btnTinh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/nut_tinh" />
+ 
+    <TextView
+        android:id="@+id/tvKetQua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="#F1F5F8"
+        android:lineSpacingExtra="4dp"
+        android:padding="16dp"
+        android:text="@string/chua_tinh"
+        android:textColor="#1F2933"
+        android:textSize="16sp" />
+ 
+</LinearLayout>
+3.3. MainActivity.java
+package vn.edu.vhu.ltdd.a14test;
+ 
+import android.os.Bundle;
+import android.util.Log;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+ 
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+ 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+ 
+/**
+ * MÃ n hÃ¬nh nhá» Ä‘á»ƒ cÃ³ cÃ¡i mÃ  gá»¡ lá»—i vÃ  Ä‘Ã³ng gÃ³i.
+ *
+ * NgÆ°á»i dÃ¹ng gÃµ cÃ¡c Ä‘iá»ƒm thÃ nh pháº§n, báº¥m TÃ­nh; app hiá»‡n trung bÃ¬nh,
+ * xáº¿p loáº¡i vÃ  tá»‰ lá»‡ Ä‘áº¡t. ToÃ n bá»™ phÃ©p tÃ­nh náº±m trong DiemUtil Ä‘á»ƒ
+ * unit test cháº¡y Ä‘Æ°á»£c mÃ  khÃ´ng cáº§n mÃ¡y áº£o.
+ */
+public class MainActivity extends AppCompatActivity {
+ 
+    // TODO: thay 2201234567 báº±ng MSSV cá»§a báº¡n
+    private static final String TAG = "A14_2201234567";
+ 
+    private EditText edtDiem;
+    private TextView tvKetQua;
+ 
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_main);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+            return insets;
+        });
+ 
+        edtDiem = findViewById(R.id.edtDiem);
+        tvKetQua = findViewById(R.id.tvKetQua);
+        Button btnTinh = findViewById(R.id.btnTinh);
+ 
+        btnTinh.setOnClickListener(v -> tinh());
+    }
+ 
+    private void tinh() {
+        String nhap = edtDiem.getText().toString().trim();
+ 
+        // Log.d chá»‰ xuáº¥t hiá»‡n trong Logcat, khÃ´ng lÃ m phiá»n ngÆ°á»i dÃ¹ng.
+        // KHÃ”NG dÃ¹ng System.out.println: nÃ³ khÃ´ng cÃ³ nhÃ£n, khÃ´ng lá»c Ä‘Æ°á»£c,
+        // vÃ  bá»‹ bá» qua á»Ÿ má»™t sá»‘ thiáº¿t bá»‹.
+        Log.d(TAG, "tinh() chuá»—i nháº­p = \"" + nhap + "\"");
+ 
+        if (nhap.isEmpty()) {
+            tvKetQua.setText(R.string.chua_nhap);
+            return;
+        }
+ 
+        List<Double> ds = new ArrayList<>();
+        for (String phan : nhap.split("[,;\\s]+")) {
+            if (phan.isEmpty()) continue;
+            try {
+                ds.add(Double.parseDouble(phan.replace(',', '.')));
+            } catch (NumberFormatException e) {
+                // Log.w cho cáº£nh bÃ¡o, Log.e cho lá»—i nghiÃªm trá»ng.
+                // Truyá»n cáº£ Ä‘á»‘i tÆ°á»£ng e Ä‘á»ƒ Logcat in ra stack trace.
+                Log.w(TAG, "Bá» qua pháº§n tá»­ khÃ´ng pháº£i sá»‘: " + phan, e);
+            }
+        }
+ 
+        if (ds.isEmpty()) {
+            tvKetQua.setText(R.string.khong_co_so_hop_le);
+            return;
+        }
+ 
+        double[] diem = new double[ds.size()];
+        double[] trongSo = new double[ds.size()];
+        for (int i = 0; i < ds.size(); i++) {
+            diem[i] = ds.get(i);
+            trongSo[i] = 1;   // trá»ng sá»‘ báº±ng nhau
+        }
+ 
+        try {
+            double tb = DiemUtil.trungBinhCoTrongSo(diem, trongSo);
+            String loai = DiemUtil.xepLoai(tb);
+            double tiLe = DiemUtil.tiLeDat(ds);
+ 
+            // Äáº·t BREAKPOINT á»Ÿ dÃ²ng dÆ°á»›i rá»“i cháº¡y Debug Ä‘á»ƒ xem giÃ¡ trá»‹
+            // cá»§a tb, loai, tiLe trong cá»­a sá»• Variables.
+            tvKetQua.setText(String.format(Locale.US,
+                    "%s: %.2f\n%s: %s\n%s: %.1f%% (%d/%d)",
+                    getString(R.string.trung_binh), tb,
+                    getString(R.string.xep_loai), loai,
+                    getString(R.string.ti_le_dat), tiLe,
+                    DiemUtil.demDat(ds), ds.size()));
+ 
+            Log.i(TAG, "Káº¿t quáº£: tb=" + tb + ", loai=" + loai + ", tiLe=" + tiLe);
+        } catch (IllegalArgumentException e) {
+            Log.e(TAG, "Dá»¯ liá»‡u khÃ´ng há»£p lá»‡", e);
+            tvKetQua.setText(getString(R.string.loi_du_lieu, e.getMessage()));
+        }
+    }
+}
+BÃ i táº­p gá»¡ lá»—i
+Äáº·t breakpoint á»Ÿ dÃ²ng 
+tvKetQua.setText(...)
+ trong hÃ m 
+tinh()
+.
+Cháº¡y 
+Debug
+, nháº­p 
+8.5 7 9.25 4
+, báº¥m TÃ­nh.
+Trong cá»­a sá»• Variables, kiá»ƒm tra 
+tb
+, 
+loai
+, 
+tiLe
+. Chá»¥p mÃ n hÃ¬nh â€” Ä‘Ã¢y lÃ  áº£nh ná»™p kÃ¨m bÃ¡o cÃ¡o.
+DÃ¹ng 
+Evaluate Expression
+ (Alt+F8) gÃµ 
+DiemUtil.xepLoai(9.0)
+ vÃ  xem káº¿t quáº£ ngay mÃ  khÃ´ng pháº£i sá»­a mÃ£.
+Pháº§n 4. ÄÃ³ng gÃ³i á»©ng dá»¥ng (â‰ˆ 35 phÃºt)
+4.1. Táº¡o kho khÃ³a
+Cháº¡y 
+má»™t láº§n
+ cho cáº£ Ä‘á»i á»©ng dá»¥ng. ThÆ° má»¥c nÃ o cÅ©ng Ä‘Æ°á»£c, miá»…n lÃ  báº¡n nhá»› chá»— vÃ  sao lÆ°u.
+keytool -genkeypair -v -keystore doan-int4211.jks \
+        -keyalg RSA -keysize 2048 -validity 10000 -alias khoa-phat-hanh
+Lá»‡nh sáº½ há»i máº­t kháº©u, há» tÃªn, Ä‘Æ¡n vá»‹, thÃ nh phá»‘. 
+Äiá»n tháº­t
+, Ä‘á»«ng gÃµ bá»«a â€” thÃ´ng tin nÃ y náº±m vÄ©nh viá»…n trong chá»©ng chá»‰.
+Máº¥t kho khÃ³a lÃ  máº¥t á»©ng dá»¥ng
+Android vÃ  Google Play chá»‰ nháº­n báº£n cáº­p nháº­t Ä‘Æ°á»£c kÃ½ báº±ng 
+Ä‘Ãºng khÃ³a
+ Ä‘Ã£ kÃ½ báº£n Ä‘áº§u tiÃªn.
+Máº¥t khÃ³a thÃ¬ khÃ´ng cáº­p nháº­t Ä‘Æ°á»£c ná»¯a: pháº£i Ä‘Äƒng app má»›i dÆ°á»›i tÃªn gÃ³i khÃ¡c vÃ  bá» láº¡i toÃ n bá»™ ngÆ°á»i dÃ¹ng cÅ©.
+Sao lÆ°u tá»‡p 
+.jks
+ ra 
+Ã­t nháº¥t hai nÆ¡i
+ khÃ¡c mÃ¡y Ä‘ang dÃ¹ng.
+4.2. keystore.properties
+Äáº·t á»Ÿ thÆ° má»¥c gá»‘c dá»± Ã¡n vÃ  
+thÃªm ngay vÃ o 
+.gitignore
+.
+storeFile=../doan-int4211.jks
+storePassword=matkhau-cua-ban
+keyAlias=khoa-phat-hanh
+keyPassword=matkhau-cua-ban
+Má»¥c Ä‘Ã­ch: Ä‘á»ƒ 
+build.gradle.kts
+ commit lÃªn GitHub Ä‘Æ°á»£c mÃ  máº­t kháº©u thÃ¬ khÃ´ng. Máº­t kháº©u Ä‘Ã£ lá»t lÃªn GitHub má»™t láº§n lÃ  coi nhÆ° lá»™ â€” ká»ƒ cáº£ khi báº¡n xÃ³a commit Ä‘Ã³, nÃ³ váº«n náº±m trong lá»‹ch sá»­.
+4.3. app/build.gradle.kts
+// app/build.gradle.kts â€” chá»‰ chÃ©p pháº§n liÃªn quan tá»›i A14.
+// Giá»¯ nguyÃªn cÃ¡c pháº§n khÃ¡c mÃ  Android Studio Ä‘Ã£ sinh ra.
+ 
+import java.util.Properties
+import java.io.FileInputStream
+ 
+plugins {
+    alias(libs.plugins.android.application)
+}
+ 
+// Äá»c máº­t kháº©u kho khÃ³a tá»« tá»‡p keystore.properties (KHÃ”NG commit tá»‡p nÃ y).
+val khoaProps = Properties()
+val khoaFile = rootProject.file("keystore.properties")
+if (khoaFile.exists()) {
+    khoaProps.load(FileInputStream(khoaFile))
+}
+ 
+android {
+    namespace = "vn.edu.vhu.ltdd.a14test"
+    compileSdk = 35
+ 
+    defaultConfig {
+        applicationId = "vn.edu.vhu.ltdd.a14test"
+        minSdk = 24
+        targetSdk = 35
+ 
+        // versionCode: Sá» NGUYÃŠN, pháº£i tÄƒng má»—i láº§n ná»™p báº£n má»›i lÃªn cá»­a hÃ ng.
+        // versionName: chuá»—i cho ngÆ°á»i dÃ¹ng Ä‘á»c, muá»‘n Ä‘áº·t sao cÅ©ng Ä‘Æ°á»£c.
+        versionCode = 2
+        versionName = "1.1"
+ 
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+ 
+    signingConfigs {
+        create("release") {
+            if (khoaFile.exists()) {
+                storeFile = file(khoaProps["storeFile"] as String)
+                storePassword = khoaProps["storePassword"] as String
+                keyAlias = khoaProps["keyAlias"] as String
+                keyPassword = khoaProps["keyPassword"] as String
+            }
+        }
+    }
+ 
+    buildTypes {
+        debug {
+            // Háº­u tá»‘ Ä‘á»ƒ cÃ i Ä‘Æ°á»£c Cáº¢ báº£n debug láº«n báº£n release trÃªn cÃ¹ng má»™t mÃ¡y
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+            isMinifyEnabled = false
+        }
+        release {
+            isMinifyEnabled = true        // R8 xÃ³a mÃ£ thá»«a vÃ  Ä‘á»•i tÃªn lá»›p
+            isShrinkResources = true      // xÃ³a cáº£ tÃ i nguyÃªn khÃ´ng dÃ¹ng tá»›i
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+            if (khoaFile.exists()) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+        }
+    }
+ 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+ 
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
+}
+ 
+dependencies {
+    implementation(libs.appcompat)
+    implementation(libs.material)
+    implementation(libs.activity)
+    implementation(libs.constraintlayout)
+ 
+    // Unit test cháº¡y trÃªn mÃ¡y tÃ­nh
+    testImplementation("junit:junit:4.13.2")
+ 
+    // Test cháº¡y trÃªn mÃ¡y áº£o / Ä‘iá»‡n thoáº¡i
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
+}
+versionCode vÃ  versionName
+versionName
+ lÃ  chuá»—i cho 
+ngÆ°á»i dÃ¹ng
+ Ä‘á»c: 
+"1.1"
+, 
+"2.0-beta"
+. Äáº·t sao cÅ©ng Ä‘Æ°á»£c.
+versionCode
+ lÃ  
+sá»‘ nguyÃªn
+ mÃ  há»‡ thá»‘ng nhÃ¬n vÃ o. Hai báº£n khÃ¡c nhau mÃ  cÃ¹ng 
+versionCode
+ thÃ¬ mÃ¡y coi lÃ  má»™t â€” khÃ´ng cÃ i Ä‘Ã¨ Ä‘Æ°á»£c, Play Store tá»« chá»‘i.
+applicationIdSuffix = ".debug"
+ cho phÃ©p cÃ i 
+song song
+ báº£n Ä‘ang phÃ¡t triá»ƒn vÃ  báº£n Ä‘Ã£ kÃ½ trÃªn cÃ¹ng má»™t mÃ¡y.
+4.4. proguard-rules.pro
+# app/proguard-rules.pro
+#
+# R8 (bá»™ rÃºt gá»n mÃ£ cá»§a Android) xÃ³a má»i thá»© nÃ³ cho lÃ  khÃ´ng ai gá»i tá»›i,
+# vÃ  Ä‘á»•i tÃªn nhá»¯ng gÃ¬ cÃ²n láº¡i thÃ nh a, b, câ€¦ Viá»‡c Ä‘Ã³ lÃ m APK nháº¹ Ä‘i Ä‘Ã¡ng ká»ƒ
+# nhÆ°ng cÅ©ng lÃ m há»ng má»i Ä‘oáº¡n mÃ£ gá»i báº±ng PHáº¢N CHIáº¾U (reflection):
+# Gson, Retrofit, Serializable, cÃ¡c lá»›p náº¡p báº±ng Class.forNameâ€¦
+#
+# VÃ¬ R8 chá»‰ báº­t á»Ÿ báº£n release, lá»—i do nÃ³ gÃ¢y ra KHÃ”NG bao giá» xuáº¥t hiá»‡n
+# lÃºc báº¡n cháº¡y Run. ÄÃ³ lÃ  lÃ½ do bÃ i lab báº¯t buá»™c pháº£i thá»­ cháº¡y báº£n release.
+ 
+# ---------------------------------------------------------------- Gson / API
+# Giá»¯ nguyÃªn tÃªn trÆ°á»ng cá»§a cÃ¡c lá»›p mÃ´ hÃ¬nh, vÃ¬ Gson so khá»›p theo TÃŠN TRÆ¯á»œNG
+# vá»›i khÃ³a trong JSON. Máº¥t tÃªn lÃ  má»i trÆ°á»ng thÃ nh null.
+-keep class vn.edu.vhu.ltdd.a14test.model.** { <fields>; }
+ 
+# ------------------------------------------------------------- Serializable
+# Lá»›p Serializable cáº§n giá»¯ láº¡i cÃ¡c thÃ nh viÃªn Ä‘áº·c biá»‡t, náº¿u khÃ´ng
+# viá»‡c Ä‘á»c láº¡i Ä‘á»‘i tÆ°á»£ng sáº½ nÃ©m ngoáº¡i lá»‡.
+-keepclassmembers class * implements java.io.Serializable {
+    static final long serialVersionUID;
+    private static final java.io.ObjectStreamField[] serialPersistentFields;
+    private void writeObject(java.io.ObjectOutputStream);
+    private void readObject(java.io.ObjectInputStream);
+    java.lang.Object writeReplace();
+    java.lang.Object readResolve();
+}
+ 
+# ------------------------------------------------------------------- Views
+# Giá»¯ hÃ m dá»±ng mÃ  há»‡ thá»‘ng gá»i khi thá»•i phá»“ng (inflate) View tá»« XML.
+-keepclasseswithmembers class * {
+    public <init>(android.content.Context, android.util.AttributeSet);
+}
+ 
+# Giá»¯ cÃ¡c hÃ m Ä‘Æ°á»£c gá»i qua thuá»™c tÃ­nh android:onClick trong XML.
+-keepclassmembers class * extends android.app.Activity {
+    public void *(android.view.View);
+}
+ 
+# --------------------------------------------------------- báº£n Ä‘á»“ giáº£i mÃ£
+# Khi báº£n release crash, stack trace toÃ n chá»¯ a.b.c. Tá»‡p mapping.txt á»Ÿ
+# app/build/outputs/mapping/release/ lÃ  báº£n Ä‘á»“ dá»‹ch ngÆ°á»£c.
+# LÆ¯U Láº I tá»‡p Ä‘Ã³ cho má»—i báº£n phÃ¡t hÃ nh, náº¿u khÃ´ng báº¡n khÃ´ng Ä‘á»c ná»•i bÃ¡o lá»—i.
+-printmapping mapping.txt
+4.5. Lá»‡nh build
+Lá»‡nh
+Káº¿t quáº£ náº±m á»Ÿ
+DÃ¹ng Ä‘á»ƒ
+./gradlew assembleRelease
+app/build/outputs/apk/release/app-release.apk
+CÃ i trá»±c tiáº¿p, ná»™p bÃ i lab
+./gradlew bundleRelease
+app/build/outputs/bundle/release/app-release.aab
+Ná»™p lÃªn Google Play
+./gradlew testDebugUnitTest
+app/build/reports/tests/
+Cháº¡y toÃ n bá»™ unit test
+Pháº§n 5. VÃ¬ sao báº£n release há»ng cÃ²n báº£n debug thÃ¬ khÃ´ng
+Pháº§n nÃ y tiáº¿t kiá»‡m cho báº¡n nhiá»u giá» nháº¥t trong cáº£ bÃ i. Má»i lá»—i dÆ°á»›i Ä‘Ã¢y 
+khÃ´ng bao giá» xuáº¥t hiá»‡n
+ khi báº¡n báº¥m Run.
+Thá»© chá»‰ cÃ³ á»Ÿ báº£n release
+Háº­u quáº£ Ä‘iá»ƒn hÃ¬nh
+CÃ¡ch cháº·n trÆ°á»›c
+R8 Ä‘á»•i tÃªn lá»›p vÃ  trÆ°á»ng thÃ nh a, b, c
+Gson tráº£ vá» Ä‘á»‘i tÆ°á»£ng 
+toÃ n null
+, vÃ¬ nÃ³ so khá»›p theo tÃªn trÆ°á»ng vá»›i khÃ³a JSON
+-keep class ...model.** { <fields>; }
+R8 xÃ³a mÃ£ "khÃ´ng ai gá»i tá»›i"
+Lá»›p náº¡p báº±ng reflection (
+Class.forName
+) biáº¿n máº¥t
+-keep
+ cho má»i lá»›p gá»i qua reflection
+KhÃ´ng cÃ³ cá» 
+debuggable
+KhÃ´ng gáº¯n debugger vÃ o Ä‘Æ°á»£c
+Äá»c stack trace qua 
+mapping.txt
+Chá»¯ kÃ½ khÃ¡c báº£n debug
+KhÃ´ng cÃ i Ä‘Ã¨ Ä‘Æ°á»£c lÃªn báº£n cÅ©
+Gá»¡ báº£n debug trÆ°á»›c khi cÃ i release
+Stack trace bá»‹ xÃ¡o tÃªn
+BÃ¡o lá»—i toÃ n 
+a.b.c()
+LÆ°u 
+mapping.txt
+ cá»§a má»—i báº£n phÃ¡t hÃ nh
+Quy táº¯c báº¥t di báº¥t dá»‹ch
+Báº£n release pháº£i Ä‘Æ°á»£c cÃ i vÃ  cháº¡y thá»­ trÆ°á»›c khi ná»™p.
+KhÃ´ng bao giá» ná»™p má»™t tá»‡p APK mÃ  chÃ­nh mÃ¬nh chÆ°a má»Ÿ lÃªn xem.
+Giáº£ng viÃªn sáº½ táº£i tá»‡p báº¡n ná»™p vÃ  cÃ i lÃªn mÃ¡y. KhÃ´ng má»Ÿ Ä‘Æ°á»£c = 0 Ä‘iá»ƒm má»¥c Ä‘Ã³, khÃ´ng cÃ³ lÃ½ do nÃ o Ä‘Æ°á»£c cháº¥p nháº­n.
+Tá»‡p 
+mapping.txt
+ náº±m á»Ÿ 
+app/build/outputs/mapping/release/
+. NÃ³ lÃ  báº£n Ä‘á»“ dá»‹ch tá»« 
+a.b.c
+ vá» tÃªn tháº­t. KhÃ´ng cÃ³ nÃ³ thÃ¬ bÃ¡o lá»—i ngÆ°á»i dÃ¹ng gá»­i vá» lÃ  vÃ´ dá»¥ng â€” hÃ£y lÆ°u láº¡i cÃ¹ng má»—i tá»‡p APK báº¡n phÃ¡t hÃ nh.
+Pháº§n 6. Báº£ng kiá»ƒm thá»­ thá»§ cÃ´ng â€” 10 ca cho app A13
+PhÃ¢n biá»‡t rÃµ: 
+JUnit kiá»ƒm thá»­ logic
+, báº£ng nÃ y 
+kiá»ƒm thá»­ sáº£n pháº©m
+. KhÃ´ng cÃ¡i nÃ o thay Ä‘Æ°á»£c cÃ¡i nÃ o.
+#
+Ca thá»­
+BÆ°á»›c thá»±c hiá»‡n
+Káº¿t quáº£ Ä‘Ãºng
+Tháº­t
+1
+ThÃªm há»£p lá»‡
+Nháº­p Ä‘á»§ trÆ°á»ng â†’ ThÃªm
+Danh sÃ¡ch tÄƒng 1 dÃ²ng
+
+2
+MÃ£ trÃ¹ng
+Nháº­p mÃ£ Ä‘Ã£ cÃ³ â†’ ThÃªm
+BÃ¡o lá»—i Ä‘á», khÃ´ng thÃªm
+
+3
+Äiá»ƒm sai kiá»ƒu
+GÃµ "tÃ¡m" vÃ o Ã´ Ä‘iá»ƒm
+BÃ¡o lá»—i, khÃ´ng crash
+
+4
+Sá»­a & táº¯t app
+Sá»­a tÃªn â†’ táº¯t háº³n â†’ má»Ÿ láº¡i
+TÃªn má»›i váº«n cÃ²n
+
+5
+XÃ³a & hoÃ n tÃ¡c
+Báº¥m giá»¯ â†’ XÃ³a â†’ HoÃ n tÃ¡c
+DÃ²ng trá»Ÿ láº¡i Ä‘á»§ thÃ´ng tin
+
+6
+TÃ¬m cÃ³ dáº¥u
+GÃµ "Nguyá»…n" vÃ o Ã´ tÃ¬m
+Lá»c Ä‘Ãºng, khÃ´ng lá»—i font
+
+7
+Xoay mÃ¡y
+Xoay ngang khi Ä‘ang cÃ³ káº¿t quáº£ lá»c
+Giá»¯ nguyÃªn danh sÃ¡ch
+
+8
+MÃ¡y Ä‘áº§y bá»™ nhá»›
+Cháº¡y khi á»• gáº§n Ä‘áº§y
+BÃ¡o lá»—i, khÃ´ng crash
+
+9
+Báº£n release
+CÃ i APK Ä‘Ã£ kÃ½, láº·p láº¡i ca 1â€“5
+Giá»‘ng há»‡t báº£n debug
+
+10
+CÃ i Ä‘Ã¨
+CÃ i release má»›i lÃªn release cÅ©
+Dá»¯ liá»‡u cÅ© cÃ²n nguyÃªn
+
+Ca 8 khÃ³ dá»±ng?
+ÄÆ°á»£c phÃ©p ghi "khÃ´ng thá»­ Ä‘Æ°á»£c" kÃ¨m lÃ½ do. Ghi trung thá»±c váº«n Ä‘Æ°á»£c Ä‘iá»ƒm.
+Ghi khá»‘ng mÃ  khi há»i láº¡i khÃ´ng tráº£ lá»i Ä‘Æ°á»£c thÃ¬ máº¥t Ä‘iá»ƒm cáº£ báº£ng.
+Pháº§n 7. Ná»‘i sang Ä‘á»“ Ã¡n cuá»‘i ká»³
+Thá»© há»c hÃ´m nay
+Äá»“ Ã¡n dÃ¹ng vÃ o viá»‡c gÃ¬
+Log cÃ³ TAG
+Backend trÃªn Render 
+ngá»§ sau 15 phÃºt
+ khÃ´ng dÃ¹ng; láº§n gá»i Ä‘áº§u máº¥t ~1 phÃºt. KhÃ´ng cÃ³ log in thá»i Ä‘iá»ƒm gá»­i/nháº­n thÃ¬ báº¡n tÆ°á»Ÿng app há»ng.
+Logic tÃ¡ch khá»i mÃ n hÃ¬nh
+Há»™i Ä‘á»“ng sáº½ há»i "chá»— nÃ o trong mÃ£ kiá»ƒm tra quy táº¯c nghiá»‡p vá»¥ nÃ y?". Náº¿u nÃ³ náº±m láº«n trong hÃ m báº¥m nÃºt thÃ¬ ráº¥t khÃ³ tráº£ lá»i.
+APK release Ä‘Ã£ kÃ½
+Äá»“ Ã¡n ná»™p APK, khÃ´ng ná»™p mÃ£ rá»“i báº£o há»™i Ä‘á»“ng tá»± build.
+Báº«y sáº½ gáº·p á»Ÿ Ä‘á»“ Ã¡n: báº£n release khÃ´ng gá»i Ä‘Æ°á»£c máº¡ng
+Triá»‡u chá»©ng: APK cÃ i Ä‘Æ°á»£c, má»Ÿ Ä‘Æ°á»£c, giao diá»‡n hiá»‡n Ä‘á»§ â€” nhÆ°ng má»i lá»i gá»i API nÃ©m 
+SocketException
+.
+NguyÃªn nhÃ¢n: thiáº¿u 
+<uses-permission android:name="android.permission.INTERNET"/>
+ trong 
+AndroidManifest.xml chÃ­nh
+ (
+src/main
+).
+Vá»›i Flutter, báº£n debug Ä‘Æ°á»£c thÃªm sáºµn quyá»n nÃ y nÃªn lá»—i chá»‰ lá»™ ra á»Ÿ báº£n release. Lab F8 sáº½ gáº·p láº¡i.
+Pháº§n 8. BÃ i táº­p vá» nhÃ  & thang Ä‘iá»ƒm
+#
+YÃªu cáº§u
+Äiá»ƒm
+1
+TÃ¡ch Ã­t nháº¥t 
+hai
+ lá»›p logic thuáº§n ra khá»i Activity cá»§a app A13
+1,5
+2
+Ãt nháº¥t 
+12 hÃ m 
+@Test
+ cháº¡y xanh, cÃ³ Ä‘á»§ ca thÆ°á»ng / biÃªn / lá»—i
+2,0
+3
+áº¢nh chá»¥p má»™t phiÃªn gá»¡ lá»—i: breakpoint Ä‘ang dá»«ng + cá»­a sá»• Variables
+1,0
+4
+Táº¡o keystore, cáº¥u hÃ¬nh 
+signingConfig
+, 
+keystore.properties
+ náº±m trong 
+.gitignore
+1,5
+5
+APK release 
+Ä‘Ã£ kÃ½
+, cÃ i Ä‘Æ°á»£c, cháº¡y Ä‘Ãºng 5 ca Ä‘áº§u cá»§a báº£ng kiá»ƒm thá»­
+1,5
+6
+Báº£ng 10 ca kiá»ƒm thá»­ thá»§ cÃ´ng, Ä‘iá»n káº¿t quáº£ tháº­t
+1,0
+7
+Quy cÃ¡ch mÃ£: khÃ´ng cÃ²n 
+System.out.println
+, log cÃ³ TAG chá»©a MSSV
+0,5
+8
+NÃ¢ng cao: má»™t test 
+Espresso
+ HOáº¶C Ä‘o vÃ  bÃ¡o cÃ¡o kÃ­ch thÆ°á»›c APK trÆ°á»›c/sau R8
+1,0
+Hai chá»— máº¥t Ä‘iá»ƒm nhiá»u nháº¥t
+Má»¥c 2:
+ Ä‘á»§ 12 test nhÆ°ng cáº£ 12 Ä‘á»u lÃ  ca thÆ°á»ng thÃ¬ chá»‰ Ä‘Æ°á»£c má»™t ná»­a Ä‘iá»ƒm. Pháº£i cÃ³ ca biÃªn vÃ  ca nÃ©m ngoáº¡i lá»‡.
+Má»¥c 4:
+ giáº£ng viÃªn sáº½ má»Ÿ repo vÃ  tÃ¬m tá»‡p 
+.jks
+ hoáº·c 
+keystore.properties
+. TÃ¬m tháº¥y lÃ  trá»« háº¿t Ä‘iá»ƒm má»¥c nÃ y â€” Ä‘Ã³ lÃ  lá»—i báº£o máº­t tháº­t, khÃ´ng pháº£i lá»—i hÃ¬nh thá»©c.
+Gá»£i Ã½ cho pháº§n nÃ¢ng cao
+Espresso:
+ thÃªm 
+androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
+, viáº¿t test trong 
+src/androidTest/java
+. Má»™t test Ä‘Æ¡n giáº£n: 
+onView(withId(R.id.edtDiem)).perform(typeText("8 9")); onView(withId(R.id.btnTinh)).perform(click()); onView(withId(R.id.tvKetQua)).check(matches(withSubstring("8.50")));
+Äo kÃ­ch thÆ°á»›c APK:
+ build hai láº§n, má»™t láº§n vá»›i 
+isMinifyEnabled = false
+, má»™t láº§n 
+true
+. So sÃ¡nh kÃ­ch thÆ°á»›c tá»‡p vÃ  ghi vÃ o bÃ¡o cÃ¡o kÃ¨m tá»‰ lá»‡ giáº£m. ThÆ°á»ng giáº£m 30â€“50%.
+CÃ¡ch ná»™p
+Repo GitHub 
+A14_<MSSV>
+, cÃ³ cáº£ 
+src/main
+ láº«n 
+src/test
+.
+Tá»‡p APK release 
+Ä‘Ã­nh kÃ¨m trá»±c tiáº¿p
+ lÃªn LMS (hoáº·c Ä‘áº·t trong pháº§n Releases cá»§a GitHub).
+BÃ¡o cÃ¡o: báº£ng 10 ca + áº£nh gá»¡ lá»—i + áº£nh káº¿t quáº£ cháº¡y test (mÃ n hÃ¬nh JUnit xanh).
+Háº¡n: 
+23:59 sau 3 ngÃ y
+ ká»ƒ tá»« buá»•i lab.
+Tuáº§n sau: Lab A15
+Sprint review Ä‘á»“ Ã¡n nhÃ³m. KhÃ´ng cÃ²n kiáº¿n thá»©c Android má»›i.
+Mang theo repo nhÃ³m, backend Ä‘ang cháº¡y, vÃ  báº£n demo dÃ¹ cÃ²n dá»Ÿ.

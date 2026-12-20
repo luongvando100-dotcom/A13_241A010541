@@ -26,7 +26,7 @@ public class SinhVienDao {
 
     public long themMoi(SinhVien sv) {
         SQLiteDatabase db = helper.getWritableDatabase();
-        long id = db.insert(DbHelper.TABLE, null, toContentValues(sv));
+        long id = db.insert(DbHelper.TABLE, null, toContentValues(sv, db));
         if (id != -1) sv.setId(id);
         return id;
     }
@@ -122,7 +122,7 @@ public class SinhVienDao {
 
     public int capNhat(SinhVien sv) {
         SQLiteDatabase db = helper.getWritableDatabase();
-        return db.update(DbHelper.TABLE, toContentValues(sv),
+        return db.update(DbHelper.TABLE, toContentValues(sv, db),
                 DbHelper.COL_ID + " = ?", new String[]{String.valueOf(sv.getId())});
     }
 
@@ -152,14 +152,35 @@ public class SinhVienDao {
         helper.close();
     }
 
-    private ContentValues toContentValues(SinhVien sv) {
+    private ContentValues toContentValues(SinhVien sv, SQLiteDatabase db) {
         ContentValues v = new ContentValues();
         v.put(DbHelper.COL_MA_SV, sv.getMaSv());
         v.put(DbHelper.COL_HO_TEN, sv.getHoTen());
         v.put(DbHelper.COL_LOP, sv.getLop());
         v.put(DbHelper.COL_DIEM, sv.getDiem());
-        v.put(DbHelper.COL_EMAIL, sv.getEmail());
+        // Chỉ put email nếu bảng CSDL thực sự có cột email (tránh lỗi khi ở DB_VERSION = 1)
+        if (hasColumn(db, DbHelper.TABLE, DbHelper.COL_EMAIL)) {
+            v.put(DbHelper.COL_EMAIL, sv.getEmail());
+        }
         return v;
+    }
+
+    private boolean hasColumn(SQLiteDatabase db, String tableName, String columnName) {
+        Cursor c = null;
+        try {
+            c = db.rawQuery("PRAGMA table_info(" + tableName + ")", null);
+            int nameIndex = c.getColumnIndex("name");
+            while (c.moveToNext()) {
+                if (nameIndex != -1 && columnName.equals(c.getString(nameIndex))) {
+                    return true;
+                }
+            }
+        } catch (Exception e) {
+            // ignore
+        } finally {
+            if (c != null) c.close();
+        }
+        return false;
     }
 
     private String cotSapXep(int kieu) {
@@ -178,15 +199,16 @@ public class SinhVienDao {
         int iTen = c.getColumnIndexOrThrow(DbHelper.COL_HO_TEN);
         int iLop = c.getColumnIndexOrThrow(DbHelper.COL_LOP);
         int iDiem = c.getColumnIndexOrThrow(DbHelper.COL_DIEM);
-        int iMail = c.getColumnIndexOrThrow(DbHelper.COL_EMAIL);
+        int iMail = c.getColumnIndex(DbHelper.COL_EMAIL);
         while (c.moveToNext()) {
+            String email = (iMail != -1 && !c.isNull(iMail)) ? c.getString(iMail) : null;
             ds.add(new SinhVien(
                     c.getLong(iId),
                     c.getString(iMa),
                     c.getString(iTen),
                     c.getString(iLop),
                     c.getDouble(iDiem),
-                    c.isNull(iMail) ? null : c.getString(iMail)));
+                    email));
         }
         return ds;
     }

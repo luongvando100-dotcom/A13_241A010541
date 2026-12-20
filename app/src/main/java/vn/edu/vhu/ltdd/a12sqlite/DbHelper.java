@@ -8,14 +8,14 @@ import android.util.Log;
 import androidx.annotation.Nullable;
 
 /**
- * Lớp quản lý tệp cơ sở dữ liệu (Lab A13).
+ * Lớp quản lý tệp cơ sở dữ liệu (Version 2 - Cho ảnh SAU).
  */
 public class DbHelper extends SQLiteOpenHelper {
 
     private static final String TAG = "A13_241A010541";
 
     public static final String DB_NAME = "quanlysv.db";
-    public static final int DB_VERSION = 2;   // A12 là 1 → A13 là 2
+    public static final int DB_VERSION = 2;   // Nâng lên 2 để chạy onUpgrade (ALTER TABLE)
 
     public static final String TABLE = "sinh_vien";
     public static final String COL_ID = "id";
@@ -23,7 +23,7 @@ public class DbHelper extends SQLiteOpenHelper {
     public static final String COL_HO_TEN = "ho_ten";
     public static final String COL_LOP = "lop";
     public static final String COL_DIEM = "diem";
-    public static final String COL_EMAIL = "email";   // cột MỚI của A13
+    public static final String COL_EMAIL = "email";   // Cột mới
 
     private static final String SQL_CREATE =
             "CREATE TABLE " + TABLE + " (" +
@@ -55,7 +55,7 @@ public class DbHelper extends SQLiteOpenHelper {
 
     @Override
     public void onDowngrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        Log.w(TAG, "onDowngrade " + oldVersion + " → " + newVersion + ": tạo lại từ đầu");
+        Log.w(TAG, "onDowngrade " + oldVersion + " → " + newVersion);
         db.execSQL("DROP TABLE IF EXISTS " + TABLE);
         onCreate(db);
     }
